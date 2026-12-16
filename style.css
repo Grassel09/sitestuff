@@ -1,0 +1,11 @@
+/* Общие стили сайта */
+body { margin: 0; padding: 0; }
+table { margin: 0 auto; border-collapse: collapse; }
+td { padding: 0; }
+img { display: block; border: 0; }
+a { text-decoration: none; }
+
+/* Нижний блок со ссылками на внешние источники */
+.sources { margin-top: -4px; position: relative; background: #0F1015; color: #9A9AA3; text-align: center; font-family: Arial, Helvetica, sans-serif; font-size: 15px; padding: 18px 0 22px 0; }
+.sources a { color: #D6D6DC; margin: 0 12px; }
+.sources a:hover { color: #FFFFFF; text-decoration: underline; }
